@@ -6,8 +6,8 @@ author: "Cypher"
 category: "artigo"
 tags: ["artigo", "componentes", "embed"]
 featured: false
-thumb: "https://github.com/daoliveirafilho/persona-astro-exemplo/blob/master/src/images/work/three.webp"
-large: "https://github.com/daoliveirafilho/persona-astro-exemplo/blob/master/src/images/work/three.webp"
+thumb: "https://rekall.log.br/assets/images/work/three.webp"
+large: "https://rekall.log.br/assets/images/work/three.webp"
 ---
 
 ### Exemplo de Texto Formatado

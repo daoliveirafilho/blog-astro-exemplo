@@ -34,7 +34,7 @@ Embed GitHub Gists usando `#gist` com o seu shortcode:
 
 Embed documentos PDF usando `#pdf` com o seu shortcode:
 
-#pdf rekall.log.br/assets/pdf/profile.pdf
+#pdf rekall.infinityfreeapp.com/curriculo/
 
 ## Audios e videos
 
